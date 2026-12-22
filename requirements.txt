@@ -23,34 +23,22 @@
   "cells": [
     {
       "id": "6d3fb894-5f88-4851-816f-10d7ae6f4f4f",
-      "cell_type": "code",
-      "source": "%%writefile requirements.txt\nstreamlit>=1.38.0\npandas>=2.0.0\nmatplotlib>=3.8.0",
-      "metadata": {
-        "trusted": true
-      },
-      "outputs": [
-        {
-          "name": "stdout",
-          "output_type": "stream",
-          "text": "Overwriting requirements.txt\n"
-        }
+      "cell_type": "markdown",
+      "source": [
+        "## Tạo `requirements.txt` cho Streamlit Community Cloud\n",
+        "Notebook này chỉ dùng để xuất file `requirements.txt` và tải về đẩy lên GitHub. Không chạy `%pip install streamlit` trong XPython/WASM."
       ],
-      "execution_count": null
+      "metadata": {}
     },
     {
       "id": "9fb4fed9-a653-42bf-99b4-1e3dd6f9c12a",
       "cell_type": "code",
-      "source": "%pip install streamlit>=1.38.0 pandas>=2.0.0 matplotlib>=3.8.0",
-      "metadata": {
-        "trusted": true
-      },
-      "outputs": [],
-      "execution_count": null
-    },
-    {
-      "id": "2df999c8-a9d2-477a-beac-e8366e95f1f0",
-      "cell_type": "code",
-      "source": "",
+      "source": [
+        "%%writefile requirements.txt\n",
+        "streamlit>=1.38.0\n",
+        "pandas>=2.0.0\n",
+        "matplotlib>=3.8.0\n"
+      ],
       "metadata": {
         "trusted": true
       },
